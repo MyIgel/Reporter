@@ -5,7 +5,7 @@ Renders a report button
 @param {dictionary} [opt] - Additional options for the button.
 @param {string} [opt.label] - Optional label for the button
 #}
-{% macro report(report_info, opt) %}
+{% macro report(report_info=null, opt={}) %}
     {% if can('report.send') and config('reporter_reasons') %}
         {% block report_button %}
 
@@ -19,7 +19,7 @@ Renders a report button
                     'size': 'sm',
                     'title': __('reporter.report'),
                     'icon_left': 'shield-fill-exclamation',
-                    'data': {'report_info': report_info|default(null)|json_encode()},
+                    'data': {'report_info': report_info|json_encode()},
                 }|merge(opt|default({}))
             ) }}
 
