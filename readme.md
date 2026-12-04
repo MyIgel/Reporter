@@ -1,3 +1,6 @@
+> [!WARNING]
+> This repository moved to [codeberg.org/MyIgel/Reporter](https://codeberg.org/MyIgel/Reporter)
+
 # Engelsystem Reporter
 
 Adds report buttons to various Engelsystem pages.
